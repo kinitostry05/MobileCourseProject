@@ -1,0 +1,93 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="#2C2C2C"
+    android:orientation="vertical"
+    android:padding="30dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Оплата"
+        android:textColor="@android:color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginTop="50dp" />
+
+    <TextView
+        android:id="@+id/tvTotalSum"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Сумма к оплате: 35499"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="40dp" />
+
+    <!-- Поля ввода с подчеркиванием -->
+    <EditText
+        android:id="@+id/etCardNumber"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Номер карты"
+        android:textColorHint="#757575"
+        android:textColor="@android:color/white"
+        android:inputType="number"
+        android:maxLength="16"
+        android:backgroundTint="#757575"
+        android:layout_marginBottom="15dp" />
+
+    <EditText
+        android:id="@+id/etExpiry"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Срок действия"
+        android:textColorHint="#757575"
+        android:textColor="@android:color/white"
+        android:inputType="date"
+        android:maxLength="5"
+        android:backgroundTint="#757575"
+        android:layout_marginBottom="15dp" />
+
+    <EditText
+        android:id="@+id/etCVV"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start"
+        android:hint="CVV"
+        android:textColorHint="#757575"
+        android:textColor="@android:color/white"
+        android:inputType="numberPassword"
+        android:maxLength="3"
+        android:backgroundTint="#757575"
+        android:layout_marginBottom="40dp" />
+
+    <Button
+        android:id="@+id/btnPay"
+        android:layout_width="280dp"
+        android:layout_height="56dp"
+        android:layout_marginBottom="16dp"
+        android:text="Оплатить"
+        android:textAllCaps="false"
+        android:textColor="#546E7A"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="@drawable/gray_button_bg"
+        app:backgroundTint="@null" />
+
+    <!-- Кнопка Отмена -->
+    <Button
+        android:id="@+id/btnCancel"
+        android:layout_width="280dp"
+        android:layout_height="56dp"
+        android:text="Отмена"
+        android:textAllCaps="false"
+        android:textColor="#546E7A"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:background="@drawable/gray_button_bg"
+        app:backgroundTint="@null" />
+
+</LinearLayout>

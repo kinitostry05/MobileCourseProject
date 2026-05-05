@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Без границ</string>
+    <string name="reg">Зарегистрироваться</string>
+    <string name="enter">Войти</string>
+    <string name="welcome">Здравствуй! Давай начнем.</string>
+    <string name="user_agreement">Пользовательское соглашение</string>
+</resources>

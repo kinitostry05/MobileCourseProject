@@ -1,0 +1,80 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/item_background"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_marginBottom="16dp">
+
+    <!-- Верхняя часть: Количество билетов и Крестик удаления -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp">
+
+        <TextView
+            android:id="@+id/tvCardCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Билеты: 0"
+            android:textColor="#757575"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true" />
+
+        <ImageView
+            android:id="@+id/btnDeleteHistory"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/delete"
+            android:padding="6dp"
+            android:visibility="gone"
+            android:background="?attr/selectableItemBackgroundBorderless" />
+    </RelativeLayout>
+
+    <!-- Основная информация -->
+    <TextView
+        android:id="@+id/tvCardFrom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Откуда: -"
+        android:textColor="#757575"
+        android:textStyle="bold"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/tvCardTo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Куда: -"
+        android:textColor="#757575"
+        android:textStyle="bold"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/tvCardDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Дата: -"
+        android:textColor="#757575"
+        android:textStyle="bold"
+        android:textSize="18sp" />
+
+    <!-- Большая кнопка отмены (для будущих поездок) -->
+    <Button
+        android:id="@+id/btnCancelTicket"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="16dp"
+        android:text="Отмена заказа"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:textColor="#757575"
+        android:background="@drawable/gray_button_bg"
+        app:backgroundTint="@null" />
+
+</LinearLayout>

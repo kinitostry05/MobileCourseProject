@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background">
+
+    <!-- 1. ШАПКА -->
+    <TextView
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="#546E7A"
+        android:gravity="center"
+        android:text="Главная"
+        android:textColor="@android:color/white"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <!-- 2. ФОРМА ЗАКАЗА -->
+    <LinearLayout
+        android:id="@+id/staticForm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/header"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"
+            android:text="Куда полетим?"
+            android:textColor="@android:color/white"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <AutoCompleteTextView
+            android:id="@+id/etFrom"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/item_background"
+            android:hint="Откуда"
+            android:paddingStart="20dp"
+            android:completionThreshold="0"
+            android:dropDownSelector="?attr/selectableItemBackground"
+            android:popupBackground="@drawable/dropdown_background"
+            android:dropDownHeight="200dp"
+            android:textColorHint="@color/white_gray"
+            android:textColor="@color/white_gray" />
+
+        <AutoCompleteTextView
+            android:id="@+id/etTo"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/item_background"
+            android:hint="Куда"
+            android:paddingStart="20dp"
+            android:completionThreshold="0"
+            android:dropDownSelector="?attr/selectableItemBackground"
+            android:popupBackground="@drawable/dropdown_background"
+            android:dropDownHeight="200dp"
+            android:textColorHint="@color/white_gray"
+            android:textColor="@color/white_gray"/>
+
+
+        <EditText
+            android:id="@+id/etDate"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/item_background"
+            android:hint="Дата"
+            android:paddingStart="20dp"
+            android:textColorHint="@color/white_gray"
+            android:textColor="@color/white_gray"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <AutoCompleteTextView
+                android:id="@+id/etTime"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/item_background"
+                android:hint="Время"
+                android:paddingStart="20dp"
+                android:focusable="false"
+                android:clickable="true"
+                android:completionThreshold="0"
+                android:textColorHint="@color/white_gray"
+                android:popupBackground="@android:color/white"
+                android:textColor="@color/white_gray"/>/>
+
+            <EditText
+                android:id="@+id/etTickets"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:hint="Кол-во билетов"
+                android:background="@drawable/item_background"
+                android:paddingStart="20dp"
+                android:textSize="18sp"
+                android:inputType="number"
+                android:textColorHint="@color/white_gray"
+                android:textColor="@color/white_gray"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnOrder"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="@android:color/white"
+            android:text="Заказать"
+            android:textAllCaps="false"
+            android:textColor="#546E7A"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:text="Популярное"
+            android:textColor="@android:color/white"
+            android:textSize="24sp" />
+    </LinearLayout>
+
+    <!-- 3. НИЖНЯЯ НАВИГАЦИЯ -->
+    <LinearLayout
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true"
+        android:background="#4FC3F7"
+        android:orientation="horizontal"
+        android:gravity="center">
+        <ImageView
+            android:id="@+id/btnNavProfile"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/user"
+            android:layout_marginEnd="80dp"/>
+        <ImageView
+            android:id="@+id/btnNavHome"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/home"/>
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvPopular"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/staticForm"
+        android:layout_above="@id/bottomNavigation"
+        android:paddingHorizontal="20dp"
+        android:clipToPadding="false"
+        android:paddingBottom="20dp" />
+
+</RelativeLayout>
